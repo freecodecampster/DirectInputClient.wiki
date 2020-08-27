@@ -1,27 +1,5 @@
 Welcome to the DirectInputClient wiki!
 
-# DirectInputClient
- Press buttons on screen that send keystrokes from an iPad Playground to Windows DirectX Games.
- 
- Requires DirectInputServer https://github.com/freecodecampster/DirectInputServer
- 
- The code examples below may be out of sync with the latest source code. Check the source code for up to date examples.
- 
- How it works
- ![How it works](https://github.com/freecodecampster/DirectInputServer/blob/master/images/DI.jpeg)
- 
- Playground Screenshot v3
-![Playground Screenshot](https://github.com/freecodecampster/DirectInputClient/blob/master/Playgroundv3.jpeg)
-
- 
- The foremost window receives the commands.
-
-## Requirements
-
-iPad running iOS 13+ Playgrounds and Windows 10. The Python server runs on Windows 10. A pre-built executable is available. Make sure the latest versions of both DirectInputClient and DirectInputServer are used as how commands are processed is likely to have changed.
-
-This playground can run on macOS and iPadOS.
-
 ## Usage
 
 Copy the contents of DirectInputClient.swift into a Swift Playground Page on iPadOS. Choose the blank template not the Xcode template as you need to edit the manifest.plist to get the playground to extend beyond the screen's safe area - this plist file doesn't exist in Xcode templates. Also copy the contents of Scancodes.swift into a file of the same name located in the sources folder.
