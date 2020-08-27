@@ -1,4 +1,4 @@
-Enum called Scancode enumerates every possible command. rawValue returns a string that DirectInputServer acts upon.
+Enum called Scancode enumerates every possible command. rawValue returns a string that DirectInputServer acts upon. The benefit of using an enum is that it autocompletes in a Playground and ensures you don't send unknown commands.
 
 Sending P.
 
