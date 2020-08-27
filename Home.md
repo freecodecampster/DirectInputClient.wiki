@@ -2,7 +2,11 @@ Welcome to the DirectInputClient wiki!
 
 ## Usage
 
-Copy the contents of DirectInputClient.swift into a Swift Playground Page on iPadOS. Choose the blank template not the Xcode template as you need to edit the manifest.plist to get the playground to extend beyond the screen's safe area - this plist file doesn't exist in Xcode templates. Also copy the contents of Scancodes.swift into a file of the same name located in the sources folder.
+The code provided is an example of how to use SwiftUI Buttons in a Playground to send textual commands to a Python server. You are expected to know enough Swift to edit it for your own purposes. There is an abundance of SwiftUI tutorials available on Apple Developer, and Youtube. SwiftUI is the easiest interface API I have come across I'd say it's even easier to implement than HTML and JavaScript.
+
+You can download a release and open it in a Playground or build up a Playground from the source files. 
+
+## Basics
 
 Specify the IP Address of the Server - run ipconfig at the command prompt on Windows to find the ipv4 address
 
@@ -11,7 +15,7 @@ Specify the IP Address of the Server - run ipconfig at the command prompt on Win
 /// Address of Python Server that simulates key presses
 let serverIPAddress = "192.168.0.16"
 
-Next tell the playground what buttons need to be displayed and their properties that is name, key to press, image to display and so on. A Swift array is used for each vertical column or VStack of buttons.
+Next tell the playground what buttons need to be displayed and their properties that is name, key to press, image to display and so on. A Swift array is used for each stack buttons.
 
 If I wanted two buttons in the first column:
 
