@@ -25,6 +25,8 @@ Button(action: {
 ```
 Implementation of TCP Connection
 
+NWEndpoint.Host = "192.168.68.105" needs to match the I.P. of the computer hosting the server.
+
 Swift code:
 ```swift
 import Foundation
