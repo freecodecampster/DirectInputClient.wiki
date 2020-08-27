@@ -45,6 +45,9 @@ You can then pass this array to CreateButtonsFromArray which create a SwiftUI bu
 
 The messageText is a String that is sent to DirectInputServer which then processes the String and carries out the key commands. Look at DirectInputServer.swift for button examples.
 
+
+Swift Code:
+
 ```
 // MARK: - Data Sources
 // Sent string commands should be single space delimited
@@ -54,6 +57,7 @@ The messageText is a String that is sent to DirectInputServer which then process
 // "<TOGGLEOFF>command1" releases the key
 // "<STOP>" gracefully terminates the connection
 ```
+
 In Swift Playgrounds run the playground, tap the buttons and have fun! When it is time to stop press the trash can icon in the top right to close the connection - otherwise your Python Server will just crash. No harm is done it just means you'll have to start the Python Server again if you wish to continue.
 
 ## Test Environment
