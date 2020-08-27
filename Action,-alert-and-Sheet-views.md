@@ -1,6 +1,6 @@
 Here is an example of how to use Action Sheets, Alerts, and Sheet views in SwiftUI.
 
-``
+```
 import SwiftUI
 import PlaygroundSupport
 
@@ -67,4 +67,4 @@ struct DetailView: View {
 PlaygroundPage.current.setLiveView(MyPlaygroundView().edgesIgnoringSafeArea(.bottom).border(Color.gray))
 // iOS Playground only not valid in Xcode Playgrounds
 PlaygroundPage.current.wantsFullScreenLiveView = true
-``
+```
