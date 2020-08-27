@@ -1,0 +1,5 @@
+## Requirements
+
+iPad running iOS 13+ Playgrounds and Windows 10. The Python server runs on Windows 10. A pre-built executable is available. Make sure the latest versions of both DirectInputClient and DirectInputServer are used as how commands are processed is likely to have changed.
+
+This playground can run on macOS and iPadOS.
