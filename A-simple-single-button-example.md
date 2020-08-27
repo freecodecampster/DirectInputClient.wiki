@@ -2,6 +2,8 @@ Sending P for pause from iPad Playground.
 DirectInputClient
 An enum called Scancode enumerates every possible command. rawValue returns a string that DirectInputServer acts upon.
 
+Sending P.
+
 Swift code:
 
 ```swift
